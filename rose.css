@@ -1,0 +1,47 @@
+/* ===== Thème rose ===== */
+:root {
+	--rose: #e75480;        /* rose principal (boutons) */
+	--rose-clair: #ef7a9f;  /* survol des boutons */
+	--rose-fonce: #c2185b;  /* clic, liens, mots en gras */
+	--bordeaux: #8e2c55;    /* titres, menu */
+}
+
+/* Boutons cliquables */
+.button, input[type="submit"], input[type="reset"], input[type="button"], button {
+	background-color: var(--rose) !important;
+	color: #fff !important;
+	border-radius: 30px;
+}
+.button:hover, input[type="submit"]:hover, button:hover {
+	background-color: var(--rose-clair) !important;
+}
+.button:active, input[type="submit"]:active, button:active {
+	background-color: var(--rose-fonce) !important;
+}
+
+/* Liens et mots en gras */
+a { color: var(--rose-fonce); }
+a:hover { color: var(--rose) !important; }
+strong { color: var(--rose-fonce); }
+
+/* Icônes des compétences, loisirs, expériences et réseaux */
+.icon.featured, .icon.featured:before, .social a, .social a:before {
+	color: var(--rose) !important;
+}
+
+/* Menu du haut */
+#nav { background-color: rgba(142, 44, 85, 0.95) !important; }
+#nav a { color: #fff !important; }
+#nav a:hover, #nav a.active { background-color: var(--rose) !important; }
+
+/* Titres */
+h1, h2, h3 { color: var(--bordeaux); }
+
+/* Fonds des sections (de haut en bas) */
+.wrapper.style1 { background-color: #fde7ef !important; background-image: none !important; }
+.wrapper.style2 { background-color: #fff6f9 !important; background-image: none !important; }
+.wrapper.style3 { background-color: #f9d3e1 !important; background-image: none !important; }
+.wrapper.style4 { background-color: #6d1f45 !important; background-image: none !important; }
+
+/* Titres lisibles sur le fond foncé de la section Contact */
+.wrapper.style4 h2, .wrapper.style4 h3, .wrapper.style4 p, .wrapper.style4 a { color: #fff !important; }
